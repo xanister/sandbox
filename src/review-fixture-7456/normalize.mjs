@@ -1,3 +1,3 @@
 export function normalizeStatusLabel(input) {
-  return input.toLowerCase();
+  return input.trim().toLowerCase();
 }
